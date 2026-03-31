@@ -2,8 +2,10 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="c3ebe17d-1206-4989-8b4b-65cfb239a408" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.claude/skills/backend/backend-interview-checker.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.claude/skills/backend/backend-study-checker.md" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/요즘_개발자를_위한_시스템_설계_수업/2장/분산시스템의속성.md" beforeDir="false" afterPath="$PROJECT_DIR$/요즘_개발자를_위한_시스템_설계_수업/2장/분산시스템의속성.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/요즘_개발자를_위한_시스템_설계_수업/3장/분산_시스템의_이론과_데이터_구조.md" beforeDir="false" afterPath="$PROJECT_DIR$/요즘_개발자를_위한_시스템_설계_수업/3장/분산_시스템의_이론과_데이터_구조.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,6 +40,8 @@
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/.claude/skills" />
+      <recent name="$PROJECT_DIR$/.claude/skills/backend/study-check" />
+      <recent name="$PROJECT_DIR$/.claude/skills/backend/interview-check" />
       <recent name="$PROJECT_DIR$/skills/backend" />
     </key>
   </component>
@@ -71,7 +75,9 @@
       <updated>1774173632770</updated>
       <workItem from="1774173634256" duration="4693000" />
       <workItem from="1774309903095" duration="8827000" />
-      <workItem from="1774340768301" duration="1428000" />
+      <workItem from="1774340768301" duration="2065000" />
+      <workItem from="1774909329199" duration="4847000" />
+      <workItem from="1774995894387" duration="3986000" />
     </task>
     <servers />
   </component>
